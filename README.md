@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=900&color=FF3048&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Full-Stack+Web+Developer;Java+%7C+React+%7C+JavaScript;Learning.+Building.+Improving." alt="Typing animation" />
 
 [![GitHub](https://img.shields.io/badge/GITHUB-krrishkheni-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krrishkheni)
-[![Email](https://img.shields.io/badge/EMAIL-CONTACT-111111?style=for-the-badge&logo=gmail&logoColor=FF3048)](mailto:woodora.care@gmail.com)
+[![Email](https://img.shields.io/badge/EMAIL-CONTACT-111111?style=for-the-badge&logo=gmail&logoColor=FF3048)](mailto:krishkheni2007@gmail.com)
 
 </div>
 
@@ -93,7 +93,7 @@ Explore experiments, learning projects, and development work.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github)](https://github.com/krrishkheni) [![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=FF3048)](mailto:woodora.care@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github)](https://github.com/krrishkheni) [![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=FF3048)](mailto:krishkheni2007@gmail.com)
 
 `// THANKS FOR VISITING MY PROFILE`
 
