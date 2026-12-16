@@ -1,0 +1,12 @@
+KRISH KHENI — GITHUB PROFILE (PHONE UPLOAD)
+
+IMPORTANT: All files in this ZIP are intended to be uploaded directly into the ROOT of your GitHub profile repository. Do NOT create an assets folder.
+
+Steps:
+1. Extract this ZIP on your phone.
+2. Open your GitHub profile repository (repository name: krrishkheni).
+3. Tap Add file > Upload files.
+4. Select README.md, red-pixel-profile.png, focus-panels.png, and profile.jpg together.
+5. Commit changes.
+
+The README image paths already point to files in the repository root.
