@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="red-pixel-profile.png" width="100%" alt="Krish Kheni red pixel developer banner" />
 
@@ -17,10 +17,11 @@
 krish@github:~$ whoami
 ```
 
-Hey, I'm **Krish Kheni**, a Computer Engineering student and full-stack developer from India. I enjoy turning ideas into useful web and mobile applications, exploring database internals, and building clean user experiences.
+Hey, I'm **Krish Kheni**, a Computer Engineering student and full-stack developer from India. I enjoy turning ideas into useful web and mobile applications, exploring new technologies, and building clean user experiences.
 
-- Currently building real-world full-stack and Java projects.
+- Currently building real-world full-stack and JavaScript projects.
 - Interested in backend engineering, databases, and application development.
+- Exploring new technologies and development tools.
 - Always learning, experimenting, and improving.
 
 ```console
@@ -56,36 +57,51 @@ krish@github:~$ echo "BUILD. LEARN. IMPROVE."
 <td width="50%" valign="top">
 
 ### [WOODORA](https://github.com/krrishkheni/WOODORA)
+
 **Full-Stack Furniture Platform**
 
 Product browsing, authentication, quote requests, and admin dashboard.
 
-`React` `Node.js` `Express` `MongoDB`
+`JavaScript` `React` `Node.js` `Express` `MongoDB`
 
-</td><td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### [NEXUS-DB](https://github.com/krrishkheni/NEXUS-DB)
-**Build Your Own Database Engine**
+### [Personal Portfolio](https://github.com/krrishkheni/krrishkheni.github.io)
 
-Java database engine project exploring SQL processing, indexing, and data retrieval.
+**Developer Portfolio Website**
 
-`Java` `SQL` `B+ Tree`
+Personal website showcasing my profile, skills, and development work.
 
-</td></tr><tr><td width="50%" valign="top">
+`HTML` `CSS` `JavaScript`
 
-### [Family Expense Tracker](https://github.com/krrishkheni)
-**Expense Management App**
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Family expense tracking application built with Expo and Firebase.
+### [Todo App](https://github.com/krrishkheni/todo-app)
+
+**Task Management Application**
+
+A task management application for organizing and managing daily tasks.
+
+`HTML` `CSS` `JavaScript`
+
+</td>
+<td width="50%" valign="top">
+
+### [Family Expense Tracker](https://github.com/krrishkheni/FamilyExpenseTracker-Releases)
+
+**Expense Management Mobile App**
+
+Release repository for my family expense tracking application.
 
 `React Native` `Expo` `Firebase`
 
-</td><td width="50%" valign="top">
-
-### [More Repositories](https://github.com/krrishkheni?tab=repositories)
-Explore experiments, learning projects, and development work.
-
-</td></tr></table>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -93,7 +109,8 @@ Explore experiments, learning projects, and development work.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github)](https://github.com/krrishkheni) [![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=FF3048)](mailto:krishkheni2007@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github)](https://github.com/krrishkheni)
+[![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=FF3048)](mailto:krishkheni2007@gmail.com)
 
 `// THANKS FOR VISITING MY PROFILE`
 
